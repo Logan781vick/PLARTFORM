@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Child Safety & Awareness Platform</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="landing-hero">
+    <h1 class="landing-hero-title">CHILD SAFE AND AWARENESS PLATFORM</h1>
+  </div>
+  <section id="landingPanel" class="landing">
+    <div class="topbar buttons-vertical">
+      <button id="userBtn" class="primary" type="button">User Platform</button>
+      <button id="adminBtn" class="ghost" type="button">Admin Platform</button>
+    </div>
+  </section>
+
+  <div id="loginModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <div class="modal-card">
+      <h3 id="loginTitle">Admin Login</h3>
+      <input id="loginEmail" type="email" placeholder="email" />
+      <input id="loginPassword" type="password" placeholder="password" />
+      <div class="modal-actions">
+        <button id="doLogin" class="primary" type="button">Sign in</button>
+        <button id="closeLogin" class="ghost" type="button">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="userWrapper" class="hidden animated">
+    <header>
+      <h1>Child Safety & Awareness Platform</h1>
+    </header>
+
+    <section id="advancerWrap" class="section card">
+      <p id="advancer" class="advancer" aria-live="polite"></p>
+    </section>
+
+    <section id="home" class="section card">
+      <h2>Welcome</h2>
+      <p>Learn safety tips, report concerns, and access resources for protecting children.</p>
+    </section>
+
+    <section id="tipsChildren" class="section card">
+      <h2>Children Safety Tips</h2>
+      <ul id="tips-children-list" class="tips-list"></ul>
+    </section>
+
+    <section id="reportChildren" class="section card">
+      <h2>Children Report an Issue Dashboard</h2>
+      <form id="reportFormChildren" class="form">
+        <input type="text" id="firstNameChildren" placeholder="First name" />
+        <input type="text" id="lastNameChildren" placeholder="Last name" />
+        <input type="tel" id="phoneChildren" placeholder="Phone number" />
+        <textarea id="issueChildren" placeholder="Report / Describe an issue" required></textarea>
+        <div class="form-actions">
+          <button type="submit" class="primary">Submit</button>
+        </div>
+      </form>
+      <div class="reply-box">
+        <h3>Admin Reply to Child</h3>
+        <div id="replyChildContent" class="reply-content">No reply yet.</div>
+      </div>
+    </section>
+
+    <section id="tipsParents" class="section card">
+      <h2>Parents Safety Tips</h2>
+      <ul id="tips-parents-list" class="tips-list"></ul>
+    </section>
+
+    <section id="reportParents" class="section card">
+      <h2>Parents Report an Issue Dashboard</h2>
+      <form id="reportFormParents" class="form">
+        <input type="text" id="firstNameParents" placeholder="First name" />
+        <input type="text" id="lastNameParents" placeholder="Last name" />
+        <input type="tel" id="phoneParents" placeholder="Phone number" />
+        <textarea id="issueParents" placeholder="Report / Describe an issue" required></textarea>
+        <div class="form-actions">
+          <button type="submit" class="primary">Submit</button>
+        </div>
+      </form>
+      <div class="reply-box">
+        <h3>Admin Reply to Parent</h3>
+        <div id="replyParentContent" class="reply-content">No reply yet.</div>
+      </div>
+    </section>
+  </main>
+
+  <main id="adminWrapper" class="hidden animated">
+    <header>
+      <h1>Admin Platform</h1>
+    </header>
+    <section id="admin" class="section card">
+      <h2>Admin Dashboard</h2>
+      <p id="adminMsg">No reports yet.</p>
+      <ul id="adminReports"></ul>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="script.js"></script>
+</body>
+</html>
